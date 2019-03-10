@@ -39,17 +39,17 @@
 Для отримання доступу до даних потрібно скористатися наступним посиланням:
 http://data.rada.gov.ua/open/data/<потрібні дані>.<формат>
 Назву даних ми дізнаємося на сайті у полі Назва Файлу відповідних нам даних. Після цього потрібно вказати формат, який ми хочемо отримати, якщо дані доступні у даному форматі. 
-url = "http://data.rada.gov.ua/open/data/mps-ids.json"
-deputies = requests.get(url)
-data_deputies= json.loads(deputies.text)
-print(data)
+    url = "http://data.rada.gov.ua/open/data/mps-ids.json"
+    deputies = requests.get(url)
+    data_deputies= json.loads(deputies.text)
+    print(data)
 
 mps-ids – це назва файлу, який ми хочемо отримати. При запуску цього модуля програма виводить на екран json файл, структура якого несе два типи інформаціїю Перший - надає інформацію про даний файл та осіб відповідальних за нього. Другий – безпосередньо посилання на цей файл та інормацію про нього. Для функціонування проекту потрібні json файли, тому будемо отримувати файл за даним посиланням:
 'https://data.rada.gov.ua/ogd/mps/data/mps-ids.json'
-url = 'https://data.rada.gov.ua/ogd/mps/data/mps-ids.json'
-deputies = requests.get(url)
-data_deputies= json.loads(deputies.text)
-print(data)
+    url = 'https://data.rada.gov.ua/ogd/mps/data/mps-ids.json'
+    deputies = requests.get(url)
+    data_deputies= json.loads(deputies.text)
+    print(data)
 
 Запустивши цей модуль, отримаємо json файл, який має таку структуру:
 "000841e9-707d-456e-84bd-12227fc426e5": {
