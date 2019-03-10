@@ -95,10 +95,10 @@ Matplotlib є гнучким, легко конфігурованим пакет
     dict	object
      list,     tuple array
      str	string
-int, long, float	number
-True	true
-False	false
-None	null
+     int, long, float	number
+    True	true
+    False	false
+    None	null
 
 Абсолютно аналогічно можна використовувати метод load або loads для того, щоб перетворити дані json об’єкти  Python.
 Проте потрібно зауважити, що це відношення не є абсолютною інверсією. Тобто, коли ви закодували об’єкт а потім кодуєте його знову, то можете отримати інший об’єкт.
