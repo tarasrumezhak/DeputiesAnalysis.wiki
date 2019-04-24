@@ -12,8 +12,7 @@
 *set_projects(self, pros) - для встановлення інформації про кількість законопроектів та прийнятих законів;
 *str(self) - для зручного представлення опису даного депутата, тобто екземпляра класу у текстовому вигляді;
 *visualize(self) - для візуалізації інформації про депутата, що показує дані по корисності цієї особи.
-=ADT DeputiesData=
-Розроблено абстрактний клас Salaries (файл deputies_data.py) для представлення зарплат всіх депутатів Верховної Ради України. Діаграма класу відображена у файлі deputies_data_diagram.png
+
 =ADT DeputiesData=
 Розроблено абстрактний клас Salaries (файл deputies_data.py) для представлення зарплат всіх депутатів Верховної Ради України. Діаграма класу відображена у файлі deputies_data_diagram.png
 
@@ -21,10 +20,10 @@
 
 В класі було реалізовано такі методи:
 *init(self) -створення нового екземпляру класу Salaries для роботи з витратами бюджету на депутатів, інформація про яких отримана через API.
-*add_salaries(self, fullname, salary)
-*add_orgs(self, fullname, orgs_count)
-*add_present(self, fullname, present)
-*add_projects(self, fullname, projects)
+*add_salaries(self, fullname, salary) - запис витрат до головного словника;
+*add_orgs(self, fullname, orgs_count) - запис організацій та комітетів до головного словника;
+*add_present(self, fullname, present) - запис присутності та відсутності до головного словника;
+*add_projects(self, fullname, projects) - запис законопроектів та прийнятих законів до головного словника;
 *set_salaries_url(self, url)- встановлення url адреси для отримання даних про витрати через API;
 *set_orgs_url(self, url)- встановлення url адреси для отримання даних про організації та комітети через API;
 *set_present_url(self, url) - встановлення url адреси для отримання даних про присутність та відсутність на засіданнях через API;
